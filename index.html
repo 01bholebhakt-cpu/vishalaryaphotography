@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Vishal Arya Photography | Wedding Photography & Cinematography</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Manrope:wght@400;600;700&display=swap" rel="stylesheet">
+
+<style>
+:root{
+  --black:#0b0b0b;
+  --gold:#c9a24d;
+  --soft:#e7cf8a;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:Manrope,sans-serif;background:var(--black);color:#fff}
+h1,h2,h3,h4{font-family:Cinzel,serif}
+a{text-decoration:none;color:inherit}
+
+.intro{position:fixed;inset:0;background:#000;display:flex;align-items:center;justify-content:center;flex-direction:column;z-index:9999}
+.intro h1{color:var(--gold);font-size:56px;animation:zoom 2.5s forwards}
+.intro p{opacity:0;margin-top:12px;letter-spacing:4px;color:#aaa;animation:fade 1.5s forwards 1.5s}
+@keyframes zoom{from{opacity:0;transform:scale(.6)}to{opacity:1}}
+@keyframes fade{to{opacity:1}}
+
+header{height:100vh;position:relative;overflow:hidden}
+.slides img{position:absolute;width:100%;height:100%;object-fit:cover;opacity:0}
+.slides img:nth-child(1){animation:slide 18s infinite}
+.slides img:nth-child(2){animation:slide 18s infinite 6s}
+.slides img:nth-child(3){animation:slide 18s infinite 12s}
+@keyframes slide{0%{opacity:0}10%{opacity:1}30%{opacity:1}40%{opacity:0}}
+header::after{content:"";position:absolute;inset:0;background:rgba(0,0,0,.55);z-index:1}
+
+.hero{position:relative;z-index:2;height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}
+.hero h1{color:var(--gold);font-size:54px}
+.hero p{margin-top:12px;color:#ddd}
+.hero .btns{margin-top:35px;display:flex;gap:20px;flex-wrap:wrap}
+.hero a{padding:14px 40px;border-radius:60px;font-family:Cinzel,serif;letter-spacing:2px;transition:.3s}
+.hero a:hover{transform:scale(1.05)}
+.reserve{border:2px solid var(--gold);color:var(--gold)}
+.enquiry{background:var(--gold);color:#000}
+
+section{padding:90px 6%}
+.section-title{text-align:center;margin-bottom:50px}
+.section-title h2{color:var(--gold)}
+.section-title p{color:#aaa;margin-top:6px}
+
+/* OWNER */
+.owner-box{max-width:900px;margin:auto;background:#111;border:1px solid rgba(201,162,77,.3);padding:40px;border-radius:18px;display:flex;gap:30px;align-items:center;flex-wrap:wrap}
+.owner-box img{width:170px;height:170px;border-radius:50%;object-fit:cover;border:3px solid var(--gold)}
+.owner-text p{color:#ccc;line-height:1.7}
+.owner-text h3{color:var(--soft);margin-top:12px}
+
+/* SERVICES */
+.services{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:25px}
+.card{background:#111;border:1px solid rgba(201,162,77,.3);padding:25px;border-radius:16px;text-align:center;transition:.3s}
+.card:hover{transform:translateY(-10px);border-color:var(--gold)}
+.card h4{color:var(--soft)}
+.card p{font-size:14px;color:#ccc}
+
+/* REVIEWS */
+.reviews{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:25px;max-width:1100px;margin:auto}
+.review-card{background:#111;border:1px solid rgba(201,162,77,.3);padding:30px;border-radius:18px;transition:.3s}
+.review-card:hover{transform:translateY(-8px);border-color:var(--gold)}
+.review-card p{color:#ccc;line-height:1.7}
+.review-card h4{margin-top:15px;color:var(--soft)}
+.review-card span{font-size:13px;color:#888}
+
+/* VIDEO */
+.video iframe{width:100%;height:480px;border-radius:18px;border:2px solid var(--gold)}
+
+/* INSTAGRAM */
+.insta{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:25px}
+
+/* FORM */
+.form-box{max-width:900px;margin:auto;background:#111;border:1px solid rgba(201,162,77,.3);padding:40px;border-radius:18px}
+.form-box input{width:100%;padding:12px;margin-bottom:14px;background:#000;border:1px solid rgba(201,162,77,.4);color:#fff;border-radius:12px}
+.form-box button{padding:14px 45px;border:none;border-radius:60px;background:var(--gold);color:#000;font-family:Cinzel,serif;letter-spacing:2px;transition:.3s}
+.form-box button:hover{transform:scale(1.05)}
+
+footer{background:#000;border-top:2px solid rgba(201,162,77,.5);padding:200px 6% 90px}
+.footer-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:60px}
+footer h3{color:var(--gold)}
+footer p,a{color:#aaa;line-height:2}
+.copy{text-align:center;margin-top:70px;color:#666;font-size:13px}
+
+@media(max-width:768px){
+.hero h1{font-size:36px}
+.video iframe{height:240px}
+.insta iframe{height:380px}
+.owner-box{text-align:center;justify-content:center}
+}
+</style>
+</head>
+<body>
+
+<div class="intro" id="intro">
+<h1>Vishal Arya Photography</h1>
+<p>Wedding Photography · Cinematography</p>
+</div>
+<script>
+setTimeout(()=>{document.getElementById("intro").remove()},3000);
+</script>
+
+<header>
+<div class="slides">
+<img src="https://images.unsplash.com/photo-1519741497674-611481863552">
+<img src="https://images.unsplash.com/photo-1520854221256-17451cc331bf">
+<img src="https://images.unsplash.com/photo-1530023367847-a683933f4172">
+</div>
+<div class="hero">
+<h1>Vishal Arya Photography</h1>
+<p>Premium Wedding Photography & Cinematic Films</p>
+<p style="font-size:14px;color:#aaa">Redefining Memories · 12+ Years of Experience</p>
+<div class="btns">
+<a class="reserve" href="https://wa.me/918923213342">Reserve Your Date</a>
+<a class="enquiry" href="#enquiry">Enquiry</a>
+</div>
+</div>
+</header>
+
+<!-- OWNER -->
+<section>
+<div class="section-title"><h2>From The Owner</h2></div>
+<div class="owner-box">
+<img src="https://images.unsplash.com/photo-1544723795-3fb6469f5b39">
+<div class="owner-text">
+<p>“Delivering timeless memories with a cinematic touch. Every frame tells your love story.”</p>
+<h3>— Vishal Photos</h3>
+<p>Vishal Arya Photography</p>
+</div>
+</div>
+</section>
+
+<!-- SERVICES -->
+<section>
+<div class="section-title"><h2>Our Services</h2></div>
+<div class="services">
+<div class="card"><h4>Luxury Wedding Coverage</h4><p>Traditional & Destination Weddings</p></div>
+<div class="card"><h4>Cinematic Wedding Films</h4><p>Story-Based Wedding Films</p></div>
+<div class="card"><h4>Pre Wedding Shoot</h4><p>Creative Couple Portraits</p></div>
+<div class="card"><h4>Event Coverage</h4><p>Corporate & Social Events</p></div>
+<div class="card"><h4>Fashion & Product Photography</h4><p>High-End Visual Storytelling</p></div>
+</div>
+</section>
+
+<!-- VIDEO -->
+<section class="video">
+<div class="section-title"><h2>Watch Our Film</h2></div>
+<div style="max-width:1100px;margin:auto">
+<iframe width="100%" height="480" src="https://www.youtube.com/embed/U_9psfPp9IU" frameborder="0" allowfullscreen></iframe>
+</div>
+</section>
+
+<!-- INSTAGRAM -->
+<section>
+<div class="section-title"><h2>Instagram Highlights</h2></div>
+<div class="insta">
+<blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/C9wuD08pM1f/" data-instgrm-version="14"></blockquote>
+<blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/DSZgz6tEkFM/" data-instgrm-version="14"></blockquote>
+<blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/DQbyoG0E8lhdWnFHUahYW7JvXzFIewFgAbDYU80/" data-instgrm-version="14"></blockquote>
+<blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/DP3WCN_EubA/" data-instgrm-version="14"></blockquote>
+<blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/DPqOixdEvS5/" data-instgrm-version="14"></blockquote>
+<blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/C4fpDmZpZ0R/" data-instgrm-version="14"></blockquote>
+<blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/DSSVv3jks6f/" data-instgrm-version="14"></blockquote>
+<blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/DPL0ZfKkl4L/" data-instgrm-version="14"></blockquote>
+<blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/DO6FH5lErkp/" data-instgrm-version="14"></blockquote>
+<blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/DPLSJjfEhAz/" data-instgrm-version="14"></blockquote>
+<blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/DOBeS5gkqL0/" data-instgrm-version="14"></blockquote>
+<blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/DN5iZJYEswx/" data-instgrm-version="14"></blockquote>
+<blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/DNiqRTbypjF/" data-instgrm-version="14"></blockquote>
+<blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/DNaOWKAy6ZL/" data-instgrm-version="14"></blockquote>
+<blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/DND3WZFSMBs/" data-instgrm-version="14"></blockquote>
+<blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/DLpzQcmSD87/" data-instgrm-version="14"></blockquote>
+<blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/DKXQ385yIMg/" data-instgrm-version="14"></blockquote>
+<blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/DKCg7YUywTH/" data-instgrm-version="14"></blockquote>
+<blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/DH-lNxHyI8f/" data-instgrm-version="14"></blockquote>
+<blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/DH0EYkdyN95/" data-instgrm-version="14"></blockquote>
+<blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/DGs0fi2ShNB/" data-instgrm-version="14"></blockquote>
+<blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/DEz23dXS7OM/" data-instgrm-version="14"></blockquote>
+<blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/DEkSmQCSZLL/" data-instgrm-version="14"></blockquote>
+<blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/DErgDAQSPfe/" data-instgrm-version="14"></blockquote>
+<blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/DD6538Vydcg/" data-instgrm-version="14"></blockquote>
+<blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/DD13Jv_SKia/" data-instgrm-version="14"></blockquote>
+<blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/DD100RgSCAs/" data-instgrm-version="14"></blockquote>
+<blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/DD15BQgypNP/" data-instgrm-version="14"></blockquote>
+<blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/DDzXvtKy611/" data-instgrm-version="14"></blockquote>
+<blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/DAqdiKTTo5_/" data-instgrm-version="14"></blockquote>
+</div>
+<script async src="https://www.instagram.com/embed.js"></script>
+</section>
+
+<!-- REVIEWS -->
+<section>
+<div class="section-title"><h2>Client Reviews</h2></div>
+<div class="reviews">
+<div class="review-card"><p>“Amazing experience, captured every emotion perfectly.”</p><h4>Rahul & Pooja</h4><span>Wedding Couple</span></div>
+<div class="review-card"><p>“Cinematic film dekh ke rona aa gaya.”</p><h4>Amit & Neha</h4><span>Wedding Couple</span></div>
+<div class="review-card"><p>“Pre wedding shoot perfect tha.”</p><h4>Vikas & Shreya</h4><span>Pre Wedding</span></div>
+<div class="review-card"><p>“Lifetime memories mil gayi.”</p><h4>Rohit & Anjali</h4><span>Wedding Couple</span></div>
+</div>
+</section>
+
+<!-- ENQUIRY FORM -->
+<section id="enquiry">
+<div class="section-title"><h2>Enquiry</h2></div>
+<div class="form-box">
+<form onsubmit="event.preventDefault();window.location.href='https://wa.me/918923213342';">
+<input placeholder="Your Name" required>
+<input placeholder="Event Date" required>
+<input placeholder="Event Location" required>
+<input placeholder="Event Type" required>
+<div style="text-align:center"><button type="submit">Send Enquiry</button></div>
+</form>
+</div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+<div class="footer-grid">
+<div>
+<h3>Vishal Arya Photography</h3>
+<p>Wedding Photography & Cinematography</p>
+<p>Delivering timeless memories</p>
+</div>
+<div>
+<h3>Contact</h3>
+<p>📞 +91 8923213342</p>
+<p>✉️ weddingstudio77@gmail.com</p>
+</div>
+<div>
+<h3>Social</h3>
+<p><a href="https://www.instagram.com/vishal_arya_photography/">Instagram</a></p>
+<p><a href="https://www.facebook.com/p/Vishal-Arya-Photography-100066767711091/">Facebook</a></p>
+<p><a href="https://www.youtube.com/watch?v=U_9psfPp9IU">YouTube</a></p>
+</div>
+</div>
+<p class="copy">© 2026 Vishal Arya Photography · Crafted With Passion</p>
+</footer>
+
+</body>
+</html>
